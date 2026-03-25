@@ -37,13 +37,7 @@ module/memtools.mjs
 module/chain.mjs
 module/int64.mjs
 module/mem.mjs
-kpatch/700.elf
-kpatch/950.elf
-kpatch/903.elf
-kpatch/900.elf
-kpatch/850.elf
-kpatch/750.elf
-kpatch/800.elf
+
 
 NETWORK:
 *
